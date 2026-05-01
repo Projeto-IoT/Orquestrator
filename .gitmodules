@@ -1,0 +1,6 @@
+[submodule "modules/backend"]
+	path = modules/backend
+	url = https://github.com/Projeto-IoT/esp32
+[submodule "modules/frontend"]
+	path = modules/frontend
+	url = https://github.com/marcos-guilherme/oreia_dashboard

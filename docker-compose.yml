@@ -1,0 +1,15 @@
+# Orquestrador: inclui todos os serviços de backend e sobe o frontend
+include:
+  - path: modules/backend/docker-compose.yml
+
+services:
+  frontend:
+    build:
+      context: modules/frontend
+      dockerfile: Dockerfile
+    container_name: oreia-frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      - api
